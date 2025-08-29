@@ -1,0 +1,7 @@
+@import "remixicon/fonts/remixicon.css";
+@import "tailwindcss";
+@layer base {
+  html {
+    font-family: "Poppins", sans-serif;
+  }
+}
